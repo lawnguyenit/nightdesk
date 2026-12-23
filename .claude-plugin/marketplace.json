@@ -1,0 +1,13 @@
+{
+  "name": "nightdesk",
+  "owner": {
+    "name": "lawnguyenit"
+  },
+  "plugins": [
+    {
+      "name": "nightdesk",
+      "source": "./",
+      "description": "A calmer dark look for the Claude desktop app: nine palettes, replies laid out by meaning, an icon on every tool row, and a small usage panel"
+    }
+  ]
+}

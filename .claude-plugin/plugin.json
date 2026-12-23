@@ -1,0 +1,18 @@
+{
+  "name": "nightdesk",
+  "version": "0.1.0",
+  "description": "A calmer dark look for the Claude desktop app: nine palettes, replies laid out by meaning, an icon on every tool row, and a small usage panel",
+  "author": {
+    "name": "lawnguyenit"
+  },
+  "homepage": "https://github.com/lawnguyenit/nightdesk",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "dark",
+    "desktop",
+    "usage",
+    "layout"
+  ],
+  "types": "./types/index.d.ts"
+}
